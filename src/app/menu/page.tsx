@@ -12,11 +12,11 @@ const categories = ["Starters", "Main Course", "Cocktails", "Mocktails", "Desser
 
 // Mock data for demo if Supabase isn't connected
 const mockMenuItems: MenuItem[] = [
-    { id: "1", name: "Paneer Tikka Angare", description: "Clay oven roasted cottage cheese with spicy marinade.", price: "$16", category: "Starters", image_url: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80", is_available: true },
-    { id: "2", name: "Royal Butter Chicken", description: "Classic tomato gravy with tandoori chicken chunks.", price: "$24", category: "Main Course", image_url: "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=80", is_available: true },
-    { id: "3", name: "Gold Leaf Martini", description: "Premium gin with edible 24k gold leaf garnish.", price: "$22", category: "Cocktails", image_url: "/menu_cocktail.png", is_available: true },
-    { id: "4", name: "Blackberry Sensation", description: "Fresh blackberries with lime and sparkling water.", price: "$12", category: "Mocktails", image_url: "https://images.unsplash.com/photo-1513558116341-75f11245ff11?auto=format&fit=crop&w=800&q=80", is_available: true },
-    { id: "5", name: "Saffron Kulfi", description: "Traditional frozen dessert with nuts and saffron.", price: "$14", category: "Desserts", image_url: "https://images.unsplash.com/photo-1579954115545-a95591f28be0?auto=format&fit=crop&w=800&q=80", is_available: true },
+    { id: "1", name: "Paneer Tikka Angare", description: "Clay oven roasted cottage cheese with spicy marinade.", price: "₹450", category: "Starters", image_url: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80", is_available: true },
+    { id: "2", name: "Royal Butter Chicken", description: "Classic tomato gravy with tandoori chicken chunks.", price: "₹650", category: "Main Course", image_url: "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=80", is_available: true },
+    { id: "3", name: "Gold Leaf Martini", description: "Premium gin with edible 24k gold leaf garnish.", price: "₹850", category: "Cocktails", image_url: "/menu_cocktail.png", is_available: true },
+    { id: "4", name: "Blackberry Sensation", description: "Fresh blackberries with lime and sparkling water.", price: "₹350", category: "Mocktails", image_url: "https://images.unsplash.com/photo-1513558116341-75f11245ff11?auto=format&fit=crop&w=800&q=80", is_available: true },
+    { id: "5", name: "Saffron Kulfi", description: "Traditional frozen dessert with nuts and saffron.", price: "₹250", category: "Desserts", image_url: "https://images.unsplash.com/photo-1579954115545-a95591f28be0?auto=format&fit=crop&w=800&q=80", is_available: true },
 ];
 
 export default function MenuPage() {

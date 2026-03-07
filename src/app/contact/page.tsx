@@ -60,8 +60,12 @@ export default function ContactPage() {
                         </div>
 
                         <div className="flex gap-4 mt-16">
-                            {[Instagram, Facebook, Twitter].map((Icon, i) => (
-                                <a key={i} href="#" className="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center text-gray-500 hover:text-luxury-gold hover:border-luxury-gold transition-all duration-300">
+                            {[
+                                { Icon: Instagram, href: "https://instagram.com" },
+                                { Icon: Facebook, href: "https://facebook.com" },
+                                { Icon: Twitter, href: "https://twitter.com" }
+                            ].map(({ Icon, href }, i) => (
+                                <a key={i} href={href} target="_blank" className="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center text-gray-500 hover:text-luxury-gold hover:border-luxury-gold transition-all duration-300">
                                     <Icon size={20} />
                                 </a>
                             ))}

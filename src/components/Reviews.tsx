@@ -63,7 +63,7 @@ export default function Reviews() {
 
                 {/* Row 2 - Moves Right */}
                 <motion.div style={{ x: x2 }} className="flex gap-6 whitespace-nowrap px-6 ml-12">
-                    {[...reviews.reverse(), ...reviews].map((review, i) => (
+                    {[...[...reviews].reverse(), ...reviews].map((review, i) => (
                         <div key={`r2-${i}`} className="inline-block w-[350px] md:w-[450px] p-8 rounded-3xl bg-black border border-white/5 hover:border-luxury-gold/30 transition-all group relative shrink-0">
                             <Quote className="absolute top-6 right-6 text-white/5 group-hover:text-luxury-gold/20 transition-colors w-16 h-16" />
                             <div className="flex gap-1 mb-6">

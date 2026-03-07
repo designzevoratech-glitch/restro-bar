@@ -68,9 +68,9 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              { name: "Royal Butter Chicken", price: "$24", cat: "Main Course", desc: "Tender chicken in a rich, creamy tomato gravy with authentic spices.", img: "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=80" },
-              { name: "Saffron Galouti Kebab", price: "$18", cat: "Starters", desc: "Melt-in-mouth minced lamb kebabs infused with saffron and royal spices.", img: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80" },
-              { name: "Signature Gold Martini", price: "$16", cat: "Cocktails", desc: "A cinematic blend of premium gin, vermouth, and hickory wood smoke.", img: "/menu_cocktail.png" }
+              { name: "Royal Butter Chicken", price: "₹650", cat: "Main Course", desc: "Tender chicken in a rich, creamy tomato gravy with authentic spices.", img: "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=80" },
+              { name: "Saffron Galouti Kebab", price: "₹550", cat: "Starters", desc: "Melt-in-mouth minced lamb kebabs infused with saffron and royal spices.", img: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80" },
+              { name: "Signature Gold Martini", price: "₹450", cat: "Cocktails", desc: "A cinematic blend of premium gin, vermouth, and hickory wood smoke.", img: "/menu_cocktail.png" }
             ].map((item, i) => (
               <motion.div
                 key={i}
@@ -136,8 +136,12 @@ export default function Home() {
               Where every dish tells a tale of royalty and every sip is a memory.
             </p>
             <div className="flex gap-4">
-              {[Instagram, Facebook, Twitter].map((Icon, i) => (
-                <Link key={i} href="#" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-gray-400 hover:text-luxury-gold hover:border-luxury-gold transition-all">
+              {[
+                { Icon: Instagram, href: "https://instagram.com" },
+                { Icon: Facebook, href: "https://facebook.com" },
+                { Icon: Twitter, href: "https://twitter.com" }
+              ].map(({ Icon, href }, i) => (
+                <Link key={i} href={href} target="_blank" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-gray-400 hover:text-luxury-gold hover:border-luxury-gold transition-all">
                   <Icon size={18} />
                 </Link>
               ))}
@@ -176,8 +180,8 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-6 md:px-12 pt-12 border-t border-white/5 flex flex-col md:row items-center justify-between gap-6 text-gray-600 text-xs uppercase tracking-widest">
           <p>© 2026 THE ROYAL INDIA. ALL RIGHTS RESERVED.</p>
           <div className="flex gap-8">
-            <Link href="#" className="hover:text-white transition-colors">Privacy Policy</Link>
-            <Link href="#" className="hover:text-white transition-colors">Terms of Service</Link>
+            <Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
+            <Link href="/terms" className="hover:text-white transition-colors">Terms of Service</Link>
           </div>
         </div>
       </footer>
